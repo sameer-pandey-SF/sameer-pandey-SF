@@ -1,5 +1,5 @@
 <h1 align="center">Hi, I'm Sameer Pandey 👋</h1>
-<h3 align="center">Salesforce Technical Lead | Salesforce Developer</h3>
+<h3 align="center">Salesforce Technical Lead | Sr. Salesforce Developer</h3>
 <p align="center">Engineering scalable Salesforce solutions and building innovative developer tools.</p>
 <p align="center">
   <img src="https://img.shields.io/badge/Experience-7%2B%20Years-032D60?style=for-the-badge" alt="7+ years experience" />
