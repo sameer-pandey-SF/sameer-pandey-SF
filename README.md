@@ -23,7 +23,7 @@ Additional expertise: asynchronous Apex, batch processing, trigger frameworks, S
 </p>
 <p>
 🏆 Salesforce Certifications
-Certification
+
 Salesforce Certified Platform Developer I
 Salesforce Certified Platform Developer II
 Salesforce Certified Associate
@@ -44,13 +44,7 @@ Lightning Console is a browser-native Salesforce development IDE designed to sim
 - Anonymous Apex, debug logs and Apex testing tools
 - Local drafts and editor theme customization
 Technology stack: JavaScript, HTML, CSS, Chrome Manifest V3, Monaco Editor, JSforce, JSZip, Salesforce Tooling API and Metadata API.
-📦 AppExchange Contributions
-Applications I have contributed to developing:
-- Pin Tags
-- Drag n Drop
-- Multi Utility
-- Opportunities Recur & Split
-- Task and Notes
+
 💼 Professional Focus
 Area	Focus
 Technical Leadership	Solution design, mentoring, code reviews and delivery
