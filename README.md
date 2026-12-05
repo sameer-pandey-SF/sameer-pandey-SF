@@ -14,7 +14,8 @@ I am a Salesforce Technical Lead with 7+ years of experience in enterprise appli
 - Exploring developer productivity through browser-native tooling.
 
 <p>
-🛠️ Technical Expertise
+  <br>
+<b>🛠️ Technical Expertise </b>
   
 Salesforce Development
 Platform & Integrations
@@ -22,18 +23,19 @@ Web & Developer Tools
 Additional expertise: asynchronous Apex, batch processing, trigger frameworks, Salesforce security and sharing, data migration, custom metadata, reports and dashboards, managed package development and technical leadership.
 </p>
 <p>
-🏆 Salesforce Certifications
+<b>🏆 Salesforce Certifications</b>
 
-Salesforce Certified Platform Developer I
-Salesforce Certified Platform Developer II
-Salesforce Certified Associate
-Salesforce Certified AI Associate
-Salesforce Certified AI Specialist
+- Salesforce Certified Platform Developer I <br>
+- Salesforce Certified Platform Developer II <br>
+- Salesforce Certified AI Specialist <br>
+- Salesforce Certified Associate<br>
+- Salesforce Certified AI Associate 
+
 </p>
 
 <p>
-🚀 Featured Project — Lightning Console
-  Creator & Developer | Chrome Extension | Under development and testing
+<b>🚀 Featured Project — Lightning Console</b>  <br>
+  Creator & Developer | Chrome Extension 
 
 Lightning Console is a browser-native Salesforce development IDE designed to simplify the Salesforce developer experience.
 - Session-aware Salesforce connectivity
