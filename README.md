@@ -44,7 +44,7 @@ I am a Salesforce Technical Lead with 7+ years of experience in enterprise appli
 
 ## 🚀 Featured Project — Lightning Console
 
-**Creator & Developer | Chrome Extension | Under development and testing**
+**Creator & Developer | Chrome Extension 
 
 Lightning Console is a browser-native Salesforce development IDE designed to simplify the Salesforce developer experience.
 
