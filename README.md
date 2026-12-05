@@ -8,7 +8,7 @@ Engineering scalable Salesforce solutions and building innovative developer tool
 
 ## 👨‍💻 About Me
 
-I am a Salesforce Technical Lead with 7.5+ years of experience in enterprise application development, technical solution design, system integrations and team leadership. I specialize in building scalable, maintainable Salesforce solutions and developer tools that simplify complex workflows.
+I am a Salesforce Technical Lead with 7+ years of experience in enterprise application development, technical solution design, system integrations and team leadership. I specialize in building scalable, maintainable Salesforce solutions and developer tools that simplify complex workflows.
 
 - Designing and implementing Salesforce solutions using Apex, Lightning Web Components and platform automation.
 - Leading development teams, gathering requirements and collaborating with business stakeholders.
